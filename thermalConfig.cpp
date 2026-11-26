@@ -4705,6 +4705,7 @@ namespace thermal {
 		{732, kera_common}, //Eliza IOT
 		{632, cliffs_common}, //cliffs
 		{614, cliffs_common}, //cliffs7
+		{642, cliffs_common}, //cliffsp
 		{623, sensor_cfg_pitti}, // Kalpeni
 		{629, niobe_common}, //Matrix
 		{652, niobe_common}, // Matrix_4k
@@ -4798,6 +4799,7 @@ namespace thermal {
 		{732, kera_specific}, //Eliza IOT
 		{632, cliffs_specific}, //cliffs
 		{614, cliffs_specific}, //cliffs7
+		{642, cliffs_specific}, //cliffsp
 		{623, pitti_specific}, // Kalpeni
 		{629, niobe_specific}, // Matrix
 		{652, niobe_specific}, // Matrix_4k
